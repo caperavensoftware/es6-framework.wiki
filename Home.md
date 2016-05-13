@@ -5,6 +5,7 @@ The purpose of this framework is to provide a baseline for developing es6 based 
 This baseline includes:
 
 1. A full set of gulp scripts for:
+
 2. Testing
 2. Building
 2. Auditing code
