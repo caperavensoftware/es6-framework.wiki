@@ -6,11 +6,11 @@ This baseline includes:
 
 1. A full set of gulp scripts for:
 
-2. Testing
-2. Building
-2. Auditing code
-2. Publishing
-2. Cleaning the structure
+Testing
+Building
+Auditing code
+Publishing
+Cleaning the structure
 
 ## Testing.
 Testing is performed using Mocha, Chai and Karma.
