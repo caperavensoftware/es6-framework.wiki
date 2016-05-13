@@ -5,12 +5,11 @@ The purpose of this framework is to provide a baseline for developing es6 based 
 This baseline includes:
 
 1. A full set of gulp scripts for:
-
-Testing
-Building
-Auditing code
-Publishing
-Cleaning the structure
+* Testing
+* Building
+* Auditing code
+* Publishing
+* Cleaning the structure
 
 ## Testing.
 Testing is performed using Mocha, Chai and Karma.
