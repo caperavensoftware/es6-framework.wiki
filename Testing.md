@@ -30,6 +30,10 @@ Once that changes you will also be able to debug your karma tests from in vs cod
 To run all the tests and make sure that they pass use the **test-unit** command.   
 This will run mocha on all the test in the "test/unit" folder.
 
+You can run a single test file by providing the attribute "--filename" and the name of the file to run relative to the "test/unit/" folder.   
+`gulp test-unit --filename calculatorTests.js`
+This will run the test file "tests/unit/calculatorTests.js"
+
 ## Code coverage
 If you want to see code coverage on all your tests use the **coverage-unit** command.   
 This command will generate a coverage folder in the root. A html report is dumped in this folder.   
