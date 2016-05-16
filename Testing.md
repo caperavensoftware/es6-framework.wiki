@@ -23,6 +23,9 @@ There are two ways to run the karma tests:
 * karma start
 * npm test
 
+Currently visual studio code does not allow for inline sourcemaps on their debugger.   
+Once that changes you will also be able to debug your karma tests from in vs code.
+
 ## Unit Testing
 To run all the tests and make sure that they pass use the **test-unit** command.   
 This will run mocha on all the test in the "test/unit" folder.
